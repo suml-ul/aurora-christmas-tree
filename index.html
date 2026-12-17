@@ -7,7 +7,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>🎄 Aurora Christmas Tree 21.0</title>
+<title>🎄 Aurora Christmas Tree 22.0</title>
 <style>
   :root {
     --accent: #7cffb2;
@@ -481,7 +481,7 @@
 <div class="controls hud" id="controlsBar">
   <button id="btnSnow" title="切换雪花 (S)">雪花</button>
   <button id="btnRain" title="切换祝福语 (R)">祝福语</button>
-  <button id="btnMusic" class="off" title="播放/暂停：We Wish You A Merry Christmas (M)">音乐</button>
+  <button id="btnMusic" class="off" title="播放/暂停：铃儿响叮当（英文） (M)">音乐</button>
   <button id="btnMusicFile" title="更换音乐：选择电脑里的音频文件">换音乐</button>
   <button id="btnFire" title="放烟花 (空格)">烟花</button>
   <button id="btnScatter" title="粒子散开并重新聚合">散开</button>
@@ -3334,7 +3334,7 @@
   const CODE_STORM_MS = 2000;
   const CODE_FONT = '"Cascadia Code", "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace';
   const CODE_STORM_LINES = [
-    '// aurora-tree :: build sequence 21.0',
+    '// aurora-tree :: build sequence 22.0',
     '// 源代码风暴 / source storm',
     'const TIERS = 10;',
     'const TIER_TURNS = 2;',
@@ -3556,7 +3556,7 @@
     ctx.textAlign = 'right';
     ctx.font = mono(small ? 9 : 10.5, 500);
     ctx.fillStyle = 'rgba(159,255,224,.8)';
-    ctx.fillText('SOURCE / 21.0', W - pad, pad + 8);
+    ctx.fillText('SOURCE / 22.0', W - pad, pad + 8);
     ctx.fillStyle = 'rgba(200,240,235,.56)';
     ctx.fillText('T+ ' + (elapsed / 1000).toFixed(2) + 's', W - pad, pad + 25);
 
