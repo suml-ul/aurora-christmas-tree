@@ -1,5 +1,8 @@
 # 代码圣诞树 20.0 · 在线版
 
+**在线访问：<https://suml-ul.github.io/aurora-christmas-tree/>**  
+仓库：<https://github.com/suml-ul/aurora-christmas-tree>
+
 单文件粒子圣诞树：2 秒代码刷屏 → 星轨螺旋成树 → 从左下方的地面盘“从右侧甩入”重聚 → 极光星空 + 竖向流动祝福雨；支持摄像头手势（张开散开、中央随机祝福，握拳聚回）。
 
 ## 文件
